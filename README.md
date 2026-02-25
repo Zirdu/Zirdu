@@ -1,32 +1,22 @@
 ## Hi there 👋
 
-<!--
-**Zirdu/Zirdu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# DevOps / Platform Engineer · Security-Focused
 
-Here are some ideas to get you started:
+Platform Engineer with a strong Linux foundation, building and operating
+production-like infrastructures with automation, observability, and
+security by design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-# DevOps / Platform Engineer · Security-focused
+Hands-on experience in system hardening, rootless container architectures,
+monitoring stacks, and structured threat modeling. Expanding into defensive
+cybersecurity (blue team) with a focus on detection and risk analysis.
 
-DevOps / Platform Engineer with a strong Linux systems background, focused on
-automation, observability, and security by design. Experienced in building and
-operating small-to-medium production-like infrastructures using Debian-based
-systems.
-
-Currently transitioning towards a Cybersecurity Analyst role, with a strong
-interest in defensive security (blue team), monitoring, and incident detection.
+📍 Europe  
+🌍 Remote-first  
+🏢 Hybrid / On-site: Lyon, France
 
 ---
 
-## Core competencies
+## Core Competencies
 
 - Linux system administration (Debian, systemd)
 - Automation and advanced Bash scripting
@@ -35,33 +25,46 @@ interest in defensive security (blue team), monitoring, and incident detection.
 - Infrastructure monitoring and alerting
 - Defensive security: hardening, Fail2Ban, UFW, WireGuard VPN
 - Log analysis and security event detection
-- Telegram-based operational alerting
+- Operational alerting workflows (Telegram integrations)
 
 ---
 
-## Highlighted projects
+## Featured Projects
 
-### 🔧 Raspi MKII
-Security-hardened Linux server built on Debian, designed as a lightweight
-production-like environment with automation, observability, and defensive
-security controls.
+### 🛡️ Raspberry-Pi-Server
+Security-focused edge infrastructure project built on Debian (x64), designed
+as a production-like environment combining platform engineering practices with
+defense-in-depth principles.
 
-> Focus: system hardening, rootless containers, monitoring, alerting, persistence
+Focus areas:
+- Linux hardening & secure remote access
+- Rootless container architecture
+- Firewall allowlist strategy & intrusion prevention
+- Observability & log monitoring
+- Threat modeling & risk-based analysis
+
+🔗 Repository:
+https://github.com/Zirdu/Raspberry-Pi-Server
+
+---
 
 ### 🔐 Observability & Security Monitoring Stack
 Centralized logging and monitoring stack using Grafana, Loki, Promtail and
 Prometheus, including automated provisioning and security-oriented dashboards.
 
+---
+
 ### ⚙️ Linux Security & Automation Scripts
-Reusable Bash and Python utilities for log parsing, SSH monitoring, alerting and
-daily operational automation.
+Reusable Bash and Python utilities for log parsing, SSH monitoring, alerting,
+and daily operational automation.
 
 ---
 
-## Professional focus
+## Professional Focus
 
-- DevOps / Platform Engineering (intermediate level)
-- Cybersecurity (junior level, blue team orientation)
+- Platform Engineering (intermediate level)
+- Security-oriented infrastructure design
+- Blue Team fundamentals: monitoring, detection, and risk analysis
 - Continuous improvement through hands-on infrastructure projects
 
 ---
@@ -74,4 +77,4 @@ daily operational automation.
 
 ---
 
-📍 Europe · Open to hybrid / on-site / remote roles
+📍 Europe · Remote-first · Hybrid / On-site in Lyon, France
