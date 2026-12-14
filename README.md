@@ -5,7 +5,7 @@ Helping teams anticipate threats and reduce their attack surface.
 
 [![Email](https://img.shields.io/badge/Email-zirdu22%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:zirdu22@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ismaelfernandezbarrientos-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ismaelfernandezbarrientos)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-222222?logo=githubpages&logoColor=white)](PORTFOLIO_URL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-222222?logo=githubpages&logoColor=white)]((https://portfolio.ifernandezba.com/))
 [![Homelab](https://img.shields.io/badge/Homelab-HomeLab--SecOps-2EA44F?logo=raspberrypi&logoColor=white)](https://github.com/Zirdu/HomeLab-SecOps)
 
 📍 Spain · 🌍 Remote-first · 🏢 Hybrid / On-site: Lyon, France
